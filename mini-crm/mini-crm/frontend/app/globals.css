@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-gray-50 text-gray-900; }
+.container { @apply max-w-6xl mx-auto px-4; }
+.card { @apply bg-white rounded-2xl shadow p-4; }
+.btn { @apply px-4 py-2 rounded-xl font-medium border; }
+.btn-primary { @apply bg-black text-white border-black; }
+.input { @apply border rounded-xl px-3 py-2 w-full; }
+.badge { @apply inline-flex items-center px-2 py-0.5 text-xs rounded-full border; }
